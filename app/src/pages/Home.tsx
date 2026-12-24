@@ -52,7 +52,7 @@ export default function Home() {
         <h1 className="text-[66px] font-bold uppercase leading-none tracking-[0.15em] text-red-500 sm:text-[79px] md:text-[106px]">
           Космос
         </h1>
-        <div className="mt-5 text-lg leading-relaxed text-white sm:text-xl">
+        <div className="mt-10 text-lg leading-relaxed text-white sm:mt-8 sm:text-xl">
           <p>Ты мой целый космос — безграничный и удивительный.</p>
           <p>Люблю тебя и восхищаюсь тобой каждый день!</p>
         </div>

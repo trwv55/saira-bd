@@ -227,7 +227,7 @@ export default function HorizonBackground() {
     })
     scene.add(new THREE.Mesh(atmosphereGeometry, atmosphereMaterial))
 
-    const clock = new THREE.Clock()
+    const startTime = performance.now()
     let raf = 0
     let scrollProgress = 0
 
@@ -238,7 +238,7 @@ export default function HorizonBackground() {
 
     const animate = () => {
       raf = requestAnimationFrame(animate)
-      const t = clock.getElapsedTime()
+      const t = (performance.now() - startTime) / 1000
 
       starFields.forEach((sf) => {
         ;(sf.material as THREE.ShaderMaterial).uniforms.time.value = t
