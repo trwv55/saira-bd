@@ -55,10 +55,7 @@
     font-weight: 700;
     line-height: 1.05;
     letter-spacing: 0.01em;
-    background: linear-gradient(120deg, #ff4d6d 0%, #ff8fa3 45%, #ffc2ce 70%, #ff4d6d 100%);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-    text-shadow: 0 0 40px rgba(255, 77, 109, 0.25);
+    color: #ef4444;
+    text-shadow: 0 0 40px rgba(239, 68, 68, 0.35);
   }
 }

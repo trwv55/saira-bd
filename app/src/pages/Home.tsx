@@ -49,12 +49,12 @@ export default function Home() {
 
       {/* Экран 1 — COSMOS как в референсе */}
       <section className="relative z-10 flex min-h-screen flex-col items-center justify-center px-6 text-center">
-        <h1 className="text-6xl font-bold uppercase tracking-[0.2em] text-white sm:text-7xl md:text-8xl">
-          COSMOS
+        <h1 className="text-[66px] font-bold uppercase leading-none tracking-[0.15em] text-red-500 sm:text-[79px] md:text-[106px]">
+          Космос
         </h1>
-        <div className="mt-5 text-base leading-relaxed text-white/70 sm:text-lg">
-          <p>Beyond the boundaries of imagination,</p>
-          <p>lies the universe of possibilities</p>
+        <div className="mt-5 text-lg leading-relaxed text-white sm:text-xl">
+          <p>Ты мой целый космос — безграничный и удивительный.</p>
+          <p>Люблю тебя и восхищаюсь тобой каждый день!</p>
         </div>
         <div className="mt-16 flex flex-col items-center gap-2 text-white/50">
           <span className="text-xs uppercase tracking-[0.3em]">scroll</span>

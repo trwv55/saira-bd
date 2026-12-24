@@ -96,13 +96,11 @@ export default function Login() {
       <div className="relative z-10 flex min-h-screen flex-col items-center justify-center px-6 text-center">
         <h1 className="hero-title text-5xl sm:text-6xl md:text-7xl">
           Сайра<span className="align-middle">♥</span>
-          <br />с днём рождения
+          <br />С Днём Рождения
         </h1>
 
-        <p className="mt-7 max-w-sm text-sm leading-relaxed text-white/80">
-          Сияй так ярко, как этот космос над нами.
-          <br />
-          Сегодня весь мир — твой. ✨
+        <p className="mt-7 max-w-sm text-lg leading-relaxed text-white">
+          Ты сияешь так же ярко, как звёзды над нами.
         </p>
 
         {step === 'email' ? (
