@@ -6,7 +6,7 @@ import { Input } from '../components/ui/input'
 import { setAuthed } from '../lib/storage'
 
 // ФИКСИРОВАННЫЙ код доступа — поменяй здесь, если нужен другой
-const ACCESS_CODE = '2612'
+const ACCESS_CODE = '2512'
 
 export default function Login() {
   const navigate = useNavigate()
